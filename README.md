@@ -1,4 +1,4 @@
-[![Taller Croquetiña: mi portfolio como un sistema solar en 3D](portfolio-taller.jpg)](https://lacroquetona.github.io/taller-croquetina/)
+[![Taller Croquetiña: la placa del catálogo con mis proyectos marcados a lápiz](portfolio-taller.jpg)](https://lacroquetona.github.io/taller-croquetina/)
 
 # Javier Meneses Perez
 
@@ -21,7 +21,7 @@ Estudio Desarrollo de Aplicaciones Multiplataforma en MEDAC Málaga y busco empr
 
 ## Proyectos
 
-- [**Taller Croquetiña**](https://lacroquetona.github.io/taller-croquetina/): mi portfolio. Un sistema solar en 3D donde cada planeta es un proyecto, con cómo funciona por dentro y su código para explorar y descargar.
+- [**Taller Croquetiña**](https://lacroquetona.github.io/taller-croquetina/): mi portfolio, montado como el catálogo de un observatorio: cada proyecto es un objeto de la placa con su entrada, cómo funciona por dentro y su código para explorar y descargar. También se puede ver como un sistema solar en 3D.
 - [**Croquetium-16**](https://github.com/LaCroquetona/croquetium-16): ordenador de 16 bits con chips TTL diseñado desde cero. La CPU completa funciona en simulación, con su ensamblador, emulador e IDE en Python.
 - [**Bitlatro**](https://github.com/LaCroquetona/Bitlatro): roguelike de cartas inspirado en Balatro para la consola TIC-80, en Python. 93 jokers y 8 barajas; el pixel art, la fuente y la música también son míos.
 - [**Cubo de Rubik**](https://github.com/LaCroquetona/cubo-rubik): cubo de 1 a 10 capas en la terminal, con notación completa y las 21 PLL.
